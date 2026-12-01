@@ -17,7 +17,7 @@ A small Windows tool that downloads **all documents from a reMarkable tablet as 
 
 1. Connect the tablet to your PC with the USB cable.
 2. On the tablet, enable **Settings → Storage → USB web interface**.
-3. Download `RemarkableDownloader.exe` from the [Releases](../../releases) page and run it.
+3. Download `reMarkableDownloader.exe` from the [Releases](../../releases) page and run it.
 4. Choose an output folder, leave the IP address as `10.11.99.1`, and click **Start download**.
 
 If Windows SmartScreen or your antivirus warns about the file, see [Troubleshooting](#troubleshooting).
