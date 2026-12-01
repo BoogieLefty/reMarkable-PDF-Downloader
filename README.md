@@ -77,4 +77,4 @@ They are listed as `FAIL` in the log. Try opening them in the web interface in y
 
 ## License
 
-Add the license of your choice here (for example MIT).
+MIT License
